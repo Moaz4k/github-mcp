@@ -1,3 +1,10 @@
 name = "github-mcp"
 main = "index.js"
 compatibility_date = "2025-01-01"
+
+[observability]
+enabled = true
+
+[observability.logs]
+invocation_logs = true
+persist = true
